@@ -2,14 +2,37 @@
 
 1. load a configuration 
 
-_read_
+## related command/s:
+
+* _read_
+
 2. assign the force field type 
-_ff_
+
+## related command/s:
+
+* _ff_
+
 3. assign the forcefield parameters/file 
-_ff_coef_
+
+## related command/s:
+
+* _ff_coef_
 4. define you dmd simulation
-_dmd_
+
+## related command/s:
+
+* _dmd_
+
 5. if necessary add a minimization ensemble and criteria for MAPP to perform such minimizations 
-_dmd_coef_ and _dmd_min_
+
+## related command/s:
+
+* _dmd_min_
+
+* _dmd_coef_
+
 6. run!
-_run_
+
+## related command/s:
+
+* _run_
