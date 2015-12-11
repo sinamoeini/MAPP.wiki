@@ -1,9 +1,7 @@
 # Doing a Diffusive MD simulation using MAPP
 
 1. load a configuration 
-
 related command/s:
-
 * _read_
 
 2. assign the force field type 
